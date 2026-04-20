@@ -1,0 +1,12 @@
+{
+  "name": "omni-ai-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "backend:dev": "npm --prefix backend run dev",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "desktop:install": "npm --prefix desktop install",
+    "desktop:dev": "npm --prefix desktop run dev",
+    "desktop:start": "npm --prefix desktop run start"
+  }
+}
